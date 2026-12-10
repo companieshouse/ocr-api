@@ -21,7 +21,7 @@
 
         <commons-lang3.version>3.20.0</commons-lang3.version>
 
-        <tess4j.version>5.18.0</tess4j.version>
+        <tess4j.version>5.22.0</tess4j.version>
         <jib-maven-plugin.version>3.3.0</jib-maven-plugin.version>
         <commons-beanutils.version>1.11.0</commons-beanutils.version>
 
@@ -41,9 +41,7 @@
       <sonar.token>${CODE_ANALYSIS_TOKEN}</sonar.token>
       <sonar.projectKey>uk.gov.companieshouse:ocr-api</sonar.projectKey>
       <sonar.projectName>ocr-api</sonar.projectName>
-
-      <!-- CVE overrides -->
-      <pdfbox.override.version>3.0.8</pdfbox.override.version>
+        
     </properties>
 
     <profiles>
@@ -79,24 +77,7 @@
             <artifactId>sonar-maven-plugin</artifactId>
             <version>${sonar-maven-plugin.version}</version>
           </dependency>
-
-            <!-- CVE-2026-23907(5.3), CVE-2026-33929(4.3) -->
-            <!-- Source: https://mvnrepository.com/artifact/org.apache.pdfbox/pdfbox -->
-            <dependency>
-                <groupId>org.apache.pdfbox</groupId>
-                <artifactId>pdfbox</artifactId>
-                <version>${pdfbox.override.version}</version>
-                <scope>compile</scope>
-            </dependency>
-
-            <!-- CVE-2026-23907(5.3), CVE-2026-33929(4.3) -->
-            <!-- Source: https://mvnrepository.com/artifact/org.apache.pdfbox/pdfbox -->
-            <dependency>
-                <groupId>org.apache.pdfbox</groupId>
-                <artifactId>pdfbox-tools</artifactId>
-                <version>${pdfbox.override.version}</version>
-                <scope>compile</scope>
-            </dependency>
+            
         </dependencies>
     </dependencyManagement>
 
