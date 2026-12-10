@@ -26,9 +26,9 @@
         <commons-beanutils.version>1.11.0</commons-beanutils.version>
 
         <!-- Spring General -->
-        <spring.boot.version>4.0.7</spring.boot.version>
+        <spring.boot.version>4.2.0</spring.boot.version>
 
-        <ch-boms.version>0.1.34</ch-boms.version>
+        <ch-boms.version>0.1.43</ch-boms.version>
 
         <!-- Maven -->
         <maven-compiler-plugin.version>3.13.0</maven-compiler-plugin.version>
@@ -43,7 +43,7 @@
       <sonar.projectName>ocr-api</sonar.projectName>
 
       <!-- CVE overrides -->
-      <pdfbox.override.version>3.0.7</pdfbox.override.version>
+      <pdfbox.override.version>3.0.8</pdfbox.override.version>
     </properties>
 
     <profiles>
