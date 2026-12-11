@@ -56,6 +56,7 @@
 
     <dependencyManagement>
         <dependencies>
+<!--            tess4j CWE-295 CWE-674-->
             <dependency>
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk18on</artifactId>
