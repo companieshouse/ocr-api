@@ -20,6 +20,7 @@
         <included.tests>unit-test</included.tests>
 
         <commons-lang3.version>3.20.0</commons-lang3.version>
+        <bcprov-jdk18on.version>1.86</bcprov-jdk18on.version>
 
         <tess4j.version>5.22.0</tess4j.version>
         <jib-maven-plugin.version>3.3.0</jib-maven-plugin.version>
@@ -55,6 +56,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.bouncycastle</groupId>
+                <artifactId>bcprov-jdk18on</artifactId>
+                <version>${bcprov-jdk18on.version}</version>
+            </dependency>
+
             <!-- Must be imported before spring-boot-dependencies so its OpenTelemetry, Tomcat and CVE pins take precedence -->
             <dependency>
                 <groupId>uk.gov.companieshouse</groupId>
@@ -122,7 +129,7 @@
         <dependency>
             <groupId>org.json</groupId>
             <artifactId>json</artifactId>
-            <version>20240303</version>
+            <version>20260814</version>
         </dependency>
 
         <dependency>
