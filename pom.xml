@@ -56,7 +56,9 @@
 
     <dependencyManagement>
         <dependencies>
-<!--            tess4j CWE-295 CWE-674-->
+<!--        Pinned to fix CVE-2026-8763 (GHSA-9pwp-9qqc-pr26), CVE-2026-13506 (GHSA-qp49-qgx5-5m26), overriding version set by tess4j.-->
+<!--        Dependency-Check does not seem to be currently picking up these vulnerabilities, whereas Dependency Track is flagging it,-->
+<!--        so be careful to check that this is fixed in both DC and DT and do not remove this simply because it is not showing up in DC.-->
             <dependency>
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk18on</artifactId>
